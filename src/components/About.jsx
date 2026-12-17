@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
-import { Award, Heart, Lock, UserRound } from 'lucide-react'
+import { Award, Heart, Lock } from 'lucide-react'
 import { EASE_CALM, VIEWPORT_CONFIG, fadeUp } from '../utils/motion'
+import zaydaPortrait from '../assets/zayda-portrait.jpg'
 
 const PILLARS = [
   {
@@ -32,20 +33,26 @@ export default function About() {
           transition={{ duration: 0.8, ease: EASE_CALM }}
           className="lg:col-span-5 flex justify-center"
         >
-          <div className="relative w-full max-w-[380px] aspect-[4/5] rounded-3xl bg-[#EDE7DD] border border-[#1F3A32]/12 overflow-hidden flex flex-col items-center justify-center p-8 text-center shadow-[0_20px_50px_-20px_rgba(31,58,50,0.14)]">
-            <div className="w-20 h-20 rounded-full bg-[#1F3A32]/8 flex items-center justify-center text-[#1F3A32] mb-5">
-              <UserRound className="w-9 h-9 stroke-[1.5]" />
+          <div className="relative w-full max-w-[380px] aspect-[3/4] rounded-3xl bg-[#EDE7DD] border border-[#1F3A32]/12 overflow-hidden shadow-[0_20px_50px_-20px_rgba(31,58,50,0.18)]">
+            <img
+              src={zaydaPortrait}
+              alt="Zayda Pastrana - Psicóloga"
+              className="w-full h-full object-cover object-top"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#1F3A32]/80 via-[#1F3A32]/30 to-transparent pointer-events-none"
+            />
+            <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between text-[#F7F4EF]">
+              <div>
+                <p className="font-serif text-xl leading-tight">
+                  Zayda Pastrana
+                </p>
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#F7F4EF]/85 mt-1">
+                  Psicóloga
+                </p>
+              </div>
             </div>
-            <p className="font-serif text-xl text-[#1F3A32]">
-              Zayda Pastrana
-            </p>
-            <p className="mt-2 text-xs uppercase tracking-widest text-[#C67D5C] font-semibold">
-              Psicóloga
-            </p>
-            <p className="mt-4 text-xs text-[#5E6763] max-w-[230px] leading-relaxed">
-              Espacio reservado para fotografía profesional oficial de la
-              especialista.
-            </p>
           </div>
         </motion.div>
 

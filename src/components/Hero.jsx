@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, ShieldCheck, ArrowDown, Sparkles } from 'lucide-react'
 import { EASE_CALM, fadeUp } from '../utils/motion'
+import heroSanctuary from '../assets/hero-sanctuary.jpg'
 
 export default function Hero() {
   return (
@@ -106,47 +107,25 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.2, ease: EASE_CALM }}
           className="lg:col-span-5 relative flex justify-center"
         >
-          <div className="relative w-full max-w-[400px] aspect-[4/5] rounded-t-[220px] rounded-b-[28px] bg-gradient-to-b from-[#EDE7DD] to-[#E2D9CB] p-6 sm:p-8 border border-[#1F3A32]/10 shadow-[0_24px_60px_-20px_rgba(31,58,50,0.16)] flex flex-col justify-between overflow-hidden">
-            {/* Botanical Calm SVG Artwork */}
-            <svg
-              viewBox="0 0 320 380"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              className="absolute inset-0 w-full h-full opacity-85 pointer-events-none"
-            >
-              <circle cx="240" cy="95" r="72" fill="#C67D5C" fillOpacity="0.16" />
-              <circle cx="105" cy="240" r="95" fill="#1F3A32" fillOpacity="0.06" />
-              <path
-                d="M160 355C160 265 162 185 182 110"
-                stroke="#1F3A32"
-                strokeOpacity="0.35"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-              />
-              <path
-                d="M166 235C130 225 108 198 106 170C134 174 158 195 166 235Z"
-                fill="#4A6B5D"
-                fillOpacity="0.28"
-              />
-              <path
-                d="M170 192C205 182 228 156 232 128C202 132 178 154 170 192Z"
-                fill="#1F3A32"
-                fillOpacity="0.2"
-              />
-              <path
-                d="M163 280C196 272 218 250 222 225C194 228 171 247 163 280Z"
-                fill="#C67D5C"
-                fillOpacity="0.25"
-              />
-            </svg>
+          <div className="relative w-full max-w-[400px] aspect-[3/4] rounded-t-[220px] rounded-b-[28px] bg-[#EDE7DD] p-6 sm:p-7 border border-[#1F3A32]/10 shadow-[0_24px_60px_-20px_rgba(31,58,50,0.18)] flex flex-col justify-between overflow-hidden">
+            {/* Emotive Sanctuary Image */}
+            <img
+              src={heroSanctuary}
+              alt="Consultorio psicológico cálido, luminoso y sereno"
+              className="absolute inset-0 w-full h-full object-cover object-center"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 bg-gradient-to-t from-[#1F3A32]/70 via-[#1F3A32]/15 to-transparent pointer-events-none"
+            />
 
-            <div className="relative z-10 flex justify-between items-start">
-              <span className="px-3 py-1 rounded-full bg-[#F7F4EF]/90 backdrop-blur-sm text-[11px] font-medium tracking-wider uppercase text-[#1F3A32]">
+            <div className="relative z-10 flex justify-center pt-1">
+              <span className="px-4 py-1.5 rounded-full bg-[#F7F4EF]/92 backdrop-blur-md text-[11px] font-semibold tracking-[0.16em] uppercase text-[#1F3A32] shadow-sm border border-[#1F3A32]/10">
                 Espacio Seguro
               </span>
             </div>
 
-            <div className="relative z-10 bg-[#F7F4EF]/92 backdrop-blur-md rounded-2xl p-5 border border-[#1F3A32]/8 shadow-sm">
+            <div className="relative z-10 bg-[#F7F4EF]/94 backdrop-blur-md rounded-2xl p-5 border border-[#1F3A32]/8 shadow-sm">
               <p className="font-serif italic text-lg text-[#1F3A32] leading-snug">
                 “Sanar no significa olvidar lo que duele, sino aprender a
                 caminar con mayor calma y claridad.”
