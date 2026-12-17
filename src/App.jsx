@@ -9,8 +9,20 @@ import AppointmentAssistant from './components/AppointmentAssistant'
 import FAQ from './components/FAQ'
 import Footer from './components/Footer'
 import FloatingWhatsApp from './components/FloatingWhatsApp'
+import Demo2App from './demo2/Demo2App'
 
 export default function App() {
+  const path = window.location.pathname.toLowerCase()
+  const hash = window.location.hash.toLowerCase()
+  const isDemo2 =
+    path.includes('propuesta-2') ||
+    path.includes('demo-2') ||
+    hash.includes('propuesta-2')
+
+  if (isDemo2) {
+    return <Demo2App />
+  }
+
   return (
     <MotionConfig reducedMotion="user">
       <div className="min-h-screen flex flex-col bg-[#F7F4EF] text-[#1C2522]">
