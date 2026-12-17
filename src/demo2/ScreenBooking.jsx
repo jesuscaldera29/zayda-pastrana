@@ -19,25 +19,25 @@ export default function ScreenBooking({ initialArea }) {
   }me gustaría solicitar una cita de ${area} (preferencia de horario: ${time}).`
 
   return (
-    <div className="h-full w-full flex flex-col justify-center bg-[#16222E] text-[#F4F6F8] px-6 sm:px-12 lg:px-16 py-8 overflow-y-auto">
+    <div className="h-full w-full overflow-y-auto flex flex-col justify-start lg:justify-center bg-[#16222E] text-[#F4F6F8] px-5 sm:px-12 lg:px-16 pt-6 pb-24 lg:py-8">
       <div className="max-w-4xl mx-auto w-full">
-        <div className="text-center mb-8">
-          <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D4A373]">
+        <div className="text-left sm:text-center mb-6 sm:mb-8">
+          <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.22em] text-[#D4A373]">
             Paso 05 · Solicitud de cita
           </span>
-          <h2 className="mt-2 text-2xl sm:text-4xl font-semibold">
+          <h2 className="mt-1.5 text-2xl sm:text-4xl font-semibold">
             Tu pase de consulta directa
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-[#B8C4D0]">
+          <p className="mt-2 text-xs sm:text-base text-[#B8C4D0]">
             Confirma los detalles y envía tu solicitud directamente por WhatsApp
             al {WHATSAPP_DISPLAY}.
           </p>
         </div>
 
-        <div className="bg-[#F4F6F8] text-[#16222E] rounded-3xl p-6 sm:p-9 shadow-2xl grid grid-cols-1 md:grid-cols-12 gap-7">
+        <div className="bg-[#F4F6F8] text-[#16222E] rounded-3xl p-5 sm:p-9 shadow-2xl grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-7">
           <div className="md:col-span-7 space-y-5">
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#526273] mb-2.5">
+              <label className="block text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[#526273] mb-2.5">
                 Área de consulta
               </label>
               <div className="flex flex-wrap gap-2">
@@ -63,7 +63,7 @@ export default function ScreenBooking({ initialArea }) {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-[#526273] mb-2.5">
+              <label className="block text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[#526273] mb-2.5">
                 Preferencia de horario
               </label>
               <div className="flex flex-wrap gap-2">
@@ -91,7 +91,7 @@ export default function ScreenBooking({ initialArea }) {
             <div>
               <label
                 htmlFor="demo2-name"
-                className="block text-xs font-semibold uppercase tracking-wider text-[#526273] mb-2"
+                className="block text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[#526273] mb-2"
               >
                 Tu nombre (opcional)
               </label>
@@ -107,7 +107,7 @@ export default function ScreenBooking({ initialArea }) {
           </div>
 
           {/* Right Ticket Summary */}
-          <div className="md:col-span-5 bg-[#16222E] text-[#F4F6F8] rounded-2xl p-6 flex flex-col justify-between">
+          <div className="md:col-span-5 bg-[#16222E] text-[#F4F6F8] rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
             <div>
               <p className="text-[11px] uppercase tracking-[0.2em] text-[#D4A373] font-semibold">
                 Resumen de solicitud
@@ -117,7 +117,7 @@ export default function ScreenBooking({ initialArea }) {
               </p>
             </div>
 
-            <div className="mt-6">
+            <div className="mt-5 sm:mt-6">
               <motion.a
                 href={buildWhatsAppUrl(message)}
                 target="_blank"

@@ -29,18 +29,27 @@
 
 /* Custom subtle scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #F7F4EF;
+  background: transparent;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #D4CCC0;
+  background: rgba(140, 145, 142, 0.35);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #B8AE9F;
+  background: rgba(140, 145, 142, 0.55);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
