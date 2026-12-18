@@ -10,14 +10,23 @@ import FAQ from './components/FAQ'
 import Footer from './components/Footer'
 import FloatingWhatsApp from './components/FloatingWhatsApp'
 import Demo2App from './demo2/Demo2App'
+import Demo3App from './demo3/Demo3App'
 
 export default function App() {
   const path = window.location.pathname.toLowerCase()
   const hash = window.location.hash.toLowerCase()
+  const isDemo3 =
+    path.includes('propuesta-3') ||
+    path.includes('demo-3') ||
+    hash.includes('propuesta-3')
   const isDemo2 =
     path.includes('propuesta-2') ||
     path.includes('demo-2') ||
     hash.includes('propuesta-2')
+
+  if (isDemo3) {
+    return <Demo3App />
+  }
 
   if (isDemo2) {
     return <Demo2App />
